@@ -31,3 +31,7 @@
 - 证据：`s2_evidence/rows.jsonl`（30 行，含 ev_markers/原文摘录）sha256=`06607dd0…a1bc6`
 - 汇总：`s2_evidence/summary.json`
 - 登记：garden-null-registry `NR-2026-j6-batch1`（PR）
+
+## 批次2 全文抽查（冻结 @46f1dc41 · 2026-12-12）
+
+FT_confirm **4/5=80% → 通过**：批次1 摘要级结论稳健；同时量化出 **1/5 摘要级高估**（全文含外部验证但摘要未提），校正后全文级缺失率估计约 59%（外推，方向不变）。
