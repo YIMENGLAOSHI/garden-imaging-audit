@@ -1,0 +1,7 @@
+{"pmid": "39548590", "source": "PMC:11566407", "readable": true, "ft_len": 51018, "ev_hits": [], "ft_confirm": true, "exp_markers": ["histopatholog"]}
+{"pmid": "39966051", "source": null, "readable": false, "reason": "no OA full text; publisher blocked/JS (recorded, not bypassed)"}
+{"pmid": "41314015", "source": null, "readable": false, "reason": "no OA full text; publisher blocked/JS (recorded, not bypassed)"}
+{"pmid": "41024088", "source": "PMC:12482038", "readable": true, "ft_len": 83600, "ev_hits": [{"marker": "external validation", "context": "es such as poor calibration, selection bias, limited use of high-dimensional data, and insufficient external validation remain barriers to clinical implementation [ 25 , 26 ]. Moreover, these weaknesses also reflect the limitations of relyi"}, {"marker": "independent dataset", "context": "performance with an accuracy of 0.91 and reasonable external validity achieving 0.74 accuracy on an independent dataset​. The most important radiomic features reflected tissue heterogeneity and suggested that radiomics features from NAWM co"}], "ft_confirm": false, "exp_markers": []}
+{"pmid": "41513702", "source": "PMC:12873139", "readable": true, "ft_len": 60498, "ev_hits": [], "ft_confirm": true, "exp_markers": ["histopatholog"]}
+{"pmid": "41917867", "source": "PMC:13162493", "readable": true, "ft_len": 82117, "ev_hits": [], "ft_confirm": true, "exp_markers": ["measured"]}
+{"pmid": "36257926", "source": "PMC:10092597", "readable": true, "ft_len": 76554, "ev_hits": [], "ft_confirm": true, "exp_markers": []}
