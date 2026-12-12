@@ -1,2 +1,3 @@
 record_id,date,project,batch,source_partner,research_phase,operator,prereg_commit,raw_file,raw_sha256,verdict,notes
 J6-B1,2026-12-12,garden-imaging-audit,batch1,-,Confirmatory,QwenWork(author-directed),3132f9e8ce57a2d6d6d0499aab872adda8ea86a1,s2_evidence/rows.jsonl,06607dd020f4a2527734a59c3c95d1e3b90e1974b2d0ce64d3b196c012ca1bc6,通过,EV_miss 22/30=73.3% WilsonCI[55.6-85.8]; slice_disc 0/30; zero1 control 0/15
+J6-B2,2026-12-12,garden-imaging-audit,batch2,-,Confirmatory,QwenWork(author-directed),46f1dc416c94e5ebcd0e3e404c0fc74bff4a66c3,s2_evidence/batch2_rows.jsonl,4a4ba02de37e8653672a83c02fd335820b02fde89522f7967c2defba0506a31d,通过,FT_confirm 4/5=80%; 1/5 abstract-level overestimation quantified; corrected full-text estimate ~59% (extrapolated)
