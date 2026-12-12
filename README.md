@@ -19,3 +19,12 @@
 ---
 
 **跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+
+## 📊 批次1 结果（S2 已闭环 · 2026-12-12）
+
+**判定=通过**（预注册冻结 @3132f9e8）：临床级主张影像 AI 论文的摘要级**外部验证缺失率 EV_miss = 22/30 = 73.3%**，Wilson 95% CI **[55.6%, 85.8%]**（下界>0.5）。
+
+- 次要：临床基线对比 7/30；**患者/切片级泄露披露 0/30**；SID-F7 冒充 0
+- 对照：zero1 技术框 0/15 临床主张标记（打分器区分主张类型而非摘要风格）
+- 证据：s2_evidence/（30 行逐篇原文摘录，sha256 锚定）· 台账 J6-B1 · H9 登记 NR-2026-j6-batch1
+- 诚实边界：摘要级关键词操作化指标，非全文；判「证据是否支持主张」，非真伪指控
