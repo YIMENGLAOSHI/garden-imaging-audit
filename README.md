@@ -1,5 +1,10 @@
 # J6 医学影像AI主张可证伪审计协议 —— 千界花园（J 系）
 
+
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 30 次提交 · **千界花园 J6 系**
+> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+
 医学影像 AI 论文/模型的可证伪第三方审计：对「模型 X 在病灶 Y 上达 Z 性能（可临床）」类主张，检验**外部验证缺失、数据/切片泄露、基线丢失、自验证**四类可检验缺口，产出五态判定并登记 H9。本仓只出**协议、检索器、判定器与复算脚本**；实际检索/判定由协议执行并在台账登记。
 
 **文档**：docs/立项说明书.md、docs/数据纪律.md、docs/复用矩阵.md、templates/、ledger/。**专利**：patents/ 专利判定：**不立** —— 临床级可证伪审计判据在社区中传播的价值最大。
