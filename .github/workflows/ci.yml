@@ -7,6 +7,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
+      - name: python compile
+        run: python -m compileall -q tools
+      - name: matched-literature query selftest
+        run: python tools/pubmed_query.py --selftest
       - name: structure
         run: |
           test -f README.md
