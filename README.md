@@ -9,6 +9,32 @@
 
 **文档**：docs/立项说明书.md、docs/数据纪律.md、docs/复用矩阵.md、templates/、ledger/。**专利**：patents/ 专利判定：**不立** —— 临床级可证伪审计判据在社区中传播的价值最大。
 
+## 目录说明
+
+| 目录 | 用途 |
+|---|---|
+| `s1_retrieval/` | S1 检索框计数与 URL（PubMed） |
+| `s2_prereg/` | 批次 1/2 预注册 |
+| `s2_evidence/` | 批次证据：逐行判定 jsonl、汇总 json、批次报告 |
+| `tools/` | `pubmed_query.py`（离线构造检索框）、`s1_retrieval.py`（真实 esearch） |
+| `docs/` | 立项说明书、数据纪律、复用矩阵等治理文档 |
+| `templates/` | 预注册模板、阶段门评审表 |
+| `ledger/` | 追加式台账：每条判定的五态结论与原始文件哈希，只追加不改写 |
+| `patents/` | 专利判定说明（不立/模板/草案） |
+
+## 复现命令
+
+```bash
+# 检索框构造自测（与 CI 一致）
+python3 tools/pubmed_query.py --selftest
+
+# 语法与台账自检
+python3 -m compileall -q .
+```
+
+**未在本机验证**：
+- `python3 tools/s1_retrieval.py` 会真实访问 NCBI eutils 并返回计数（本机跑通），但输出写入硬编码 Windows 路径 `D:\Synthesis\garden-index\s1\`，Linux 下落盘路径不可用；仓内 `s1_retrieval/` 的既有产物未重跑覆盖。
+
 ## 🔗 关联项目（千界花园）
 
 | 项目 | 关系 |
