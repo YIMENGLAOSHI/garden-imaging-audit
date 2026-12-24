@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-12 · 30 次提交 · **千界花园 J6 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-imaging-audit/commits/main) · **千界花园 J6 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 医学影像 AI 论文/模型的可证伪第三方审计：对「模型 X 在病灶 Y 上达 Z 性能（可临床）」类主张，检验**外部验证缺失、数据/切片泄露、基线丢失、自验证**四类可检验缺口，产出五态判定并登记 H9。本仓只出**协议、检索器、判定器与复算脚本**；实际检索/判定由协议执行并在台账登记。
 
@@ -39,17 +39,17 @@ python3 -m compileall -q .
 
 | 项目 | 关系 |
 |---|---|
-| [garden-medfalsify](https://github.com/yimeng2026/garden-medfalsify) | 母协议（J1 FLORA 模式的医学推广） |
-| [garden-null-registry](https://github.com/yimeng2026/garden-null-registry) | null/负结果登记出口 |
-| [garden-leakcheck](https://github.com/yimeng2026/garden-leakcheck) | 数据泄露检查器（影像切片泄露同源） |
-| [garden-baserate](https://github.com/yimeng2026/garden-baserate) | 基率平原检查（SID-F8） |
-| [evidence-schema](https://github.com/yimeng2026/evidence-schema) | 证据格式单一映射源 |
+| [garden-medfalsify](https://github.com/YIMENGLAOSHI/garden-medfalsify) | 母协议（J1 FLORA 模式的医学推广） |
+| [garden-null-registry](https://github.com/YIMENGLAOSHI/garden-null-registry) | null/负结果登记出口 |
+| [garden-leakcheck](https://github.com/YIMENGLAOSHI/garden-leakcheck) | 数据泄露检查器（影像切片泄露同源） |
+| [garden-baserate](https://github.com/YIMENGLAOSHI/garden-baserate) | 基率平原检查（SID-F8） |
+| [evidence-schema](https://github.com/YIMENGLAOSHI/evidence-schema) | 证据格式单一映射源 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
 
 ## 📊 批次1 结果（S2 已闭环 · 2026-12-12）
 
